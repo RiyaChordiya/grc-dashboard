@@ -1,0 +1,12 @@
+Risk ID,Description,Likelihood,Impact,Owner,Mitigation
+R001,Phishing attack targeting execs,High,Critical,Security Team,Phishing training + MFA
+R002,Cloud IAM over-permissioned roles,Medium,High,CloudOps,Least privilege audit monthly
+R003,Unencrypted sensitive PII data,Medium,High,GRC Lead,Data encryption at rest
+R004,Late patching of Windows servers,High,Medium,IT Ops,Patching SLAs enforced
+R005,Vendor data breach via API keys,Low,High,Legal & Procurement,Key rotation policy
+R006,Insider data exfiltration attempts,Low,Medium,Security Team,UEBA/DLP alerts
+R007,Denial of Service on public app,Medium,Medium,DevOps,WAF + Auto-scaling
+R008,Ransomware via email macro,High,Critical,Endpoint Team,EDR + backup retention
+R009,Unsecured BYOD policy,Medium,Low,HR & IT,BYOD policy + MDM solution
+R010,Compliance gap for GDPR data handling,High,High,Compliance Team,GDPR training + audits
+

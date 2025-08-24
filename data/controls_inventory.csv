@@ -1,0 +1,12 @@
+Control ID,Description,Type,Framework,Implemented
+C001,MFA for all admin accounts,Technical,NIST/SOC2,Yes
+C002,Quarterly access review,Administrative,ISO27001/PCI,Yes
+C003,Enterprise-wide disk encryption,Technical,SOC2,Yes
+C004,Annual security awareness training,Administrative,NIST,Yes
+C005,WAF deployed on public apps,Technical,NIST,Yes
+C006,Weekly vulnerability scans,Technical,PCI,Yes
+C007,API key rotation every 90 days,Administrative,CSA,No
+C008,Vendor security questionnaires,Administrative,ISO27001,In Progress
+C009,Incident response tabletop annually,Administrative,NIST,Yes
+C010,Endpoint detection & response (EDR),Technical,CIS,Yes
+
